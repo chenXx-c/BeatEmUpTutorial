@@ -1,0 +1,6331 @@
+fileFormatVersion: 2
+guid: d9e45949262dac74db3e0230b30e9072
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 10581
+        width: 121
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 968b243e5d057e4438740b82e7dc14d9
+      internalID: 350167385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_1
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 10581
+        width: 120
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c6ef6ed8dc209547847089770aeda39
+      internalID: -553644418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_2
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 10581
+        width: 122
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f6669555c17fe2468266f6bbc5648da
+      internalID: -16184069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_3
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 10581
+        width: 121
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b7778dd07fdd0c4c87a2cd316cff2ef
+      internalID: 597837952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_4
+      rect:
+        serializedVersion: 2
+        x: 1516
+        y: 10627
+        width: 272
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d4e8d2bf68b71e48b35d74390f7f042
+      internalID: 1326988908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_5
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 10389
+        width: 121
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d64c81f31a9cbd4d8b5357be8184a3c
+      internalID: -879195919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_6
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 10389
+        width: 120
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50c1c5fadaf9fb84e838b9d3dfe8c700
+      internalID: -1216308809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_7
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 10389
+        width: 121
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e355e21e5d768546bf5877e5fd478b1
+      internalID: 1123476477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_8
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 10389
+        width: 119
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e303e87f18314a42b00d46ab980700e
+      internalID: -841045418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_9
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 10189
+        width: 106
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cb19851cd4ffa74f9fda37778b34f56
+      internalID: -1604652749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_10
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 10189
+        width: 114
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 190897f3b6daac048ab1c431a2544f90
+      internalID: -756587084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_11
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 10189
+        width: 122
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac5e4b68163449d438f5c73e10b50f14
+      internalID: 384162037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_13
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 10189
+        width: 132
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 838becf614b84e845a8e0c28e3b51c43
+      internalID: 486707806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_14
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 10189
+        width: 127
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2aa39ca192fb69442855f32b33b8aadb
+      internalID: 536276674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_15
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 10189
+        width: 137
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97cc0e7435255fc4c81575a672e5e843
+      internalID: 383714413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_16
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 10189
+        width: 132
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e52ef44107167ae4aaae78b4bf295232
+      internalID: 1479741823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_18
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 10010
+        width: 111
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1bcdafa2166d6e4a9a6ebfdebd1bfe5
+      internalID: 1753881202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_19
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 10010
+        width: 106
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bf26c8e1d402b244914cb7d84200c64
+      internalID: 264179264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_20
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 9792
+        width: 122
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 490adece2d71c9f48a6bd3b65062aa26
+      internalID: 525280379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_21
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 9792
+        width: 122
+        height: 127
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0223e0bffa9e8e14ead5822b2630b131
+      internalID: 505534699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_23
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 9792
+        width: 99
+        height: 157
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93f809c953902634f83c4b0293f8ca19
+      internalID: 1064327338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_24
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 9792
+        width: 104
+        height: 117
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f6e828c38696d84ca06820614b2e216
+      internalID: -1944924875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_25
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 9792
+        width: 91
+        height: 157
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb808196a79e10c439b09383aa283af3
+      internalID: 1635875012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_27
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 9792
+        width: 99
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f11ca2bba1e402142ad62fde35aef895
+      internalID: 631001528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_28
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 9597
+        width: 122
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17175d53f9a55d94c89048ebd2b0ee1e
+      internalID: -1543667437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_29
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 9597
+        width: 121
+        height: 157
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62cb849b7fc5f674c9f2b3a071fa1809
+      internalID: 1400068626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_31
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 9422
+        width: 135
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cc5a854c391c6d4d95a7356a3617b9f
+      internalID: -643002713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_32
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 9420
+        width: 114
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7028dcd99a22f2469d105da70fa20dc
+      internalID: -282771812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_33
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 9420
+        width: 113
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1cfcf36336fcb6418e46e2130538393
+      internalID: -1983486209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_34
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 9221
+        width: 114
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fa414aa9e004de47b507b62d347cef0
+      internalID: 969025719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_35
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 9221
+        width: 106
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 212dd43287f371340a2b0e1364d449ad
+      internalID: 1462069764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_36
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 9221
+        width: 104
+        height: 161
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1900ddeb43a5d44ca08c4614ee62f5f
+      internalID: 692927119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_37
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 9054
+        width: 154
+        height: 127
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5692607b14d7b684eb5a910eff9fe3dd
+      internalID: -154256455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_38
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 9054
+        width: 150
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1c7c6c3ac098a84aa04dd1ba8dd4ef4
+      internalID: -1584645783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_40
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 9054
+        width: 151
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f408c96ce039fd64eb9e27b51df01fd6
+      internalID: -1186742662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_41
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 9054
+        width: 148
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b51140a3924521f4ead6ea60fef30579
+      internalID: -94264513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_42
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 9054
+        width: 154
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d15683d537b32ca4b958357fe0527952
+      internalID: -1602277557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_43
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 8846
+        width: 123
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b094730c1cd1bf4c9e10244aaead03f
+      internalID: 390418786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_44
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 8846
+        width: 109
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ff37afd88514da48b4d0492d43cfcdd
+      internalID: -225216957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_45
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 8846
+        width: 120
+        height: 170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e07995dbe62e0b5419a3ac9f2a4872e1
+      internalID: -797824905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_46
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 8690
+        width: 152
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ed87db66c5c21441aba33c1412239ee
+      internalID: -2034431838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_47
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 8690
+        width: 158
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e90adf0a06b86c64e99c79b4a72020fd
+      internalID: -1799218294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_48
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 8690
+        width: 216
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56148328b6df5424c993149117895b26
+      internalID: -1280011209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_49
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 8690
+        width: 167
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7ee32ae896d3ff4191f343012a33576
+      internalID: 1562686605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_50
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 8468
+        width: 126
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af57e3127a8627d4faf524857ba21ddc
+      internalID: -1185792623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_51
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 8468
+        width: 195
+        height: 155
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ab0a296f06252349ac8c8cdc743538e
+      internalID: 2029531588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_52
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 8468
+        width: 201
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3850018edc2cc614890e1147f8ecafe1
+      internalID: -797903939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_53
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 8468
+        width: 139
+        height: 184
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31fb392c7f4ee1949ba9ae671ea874fa
+      internalID: 1491305092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_54
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 8260
+        width: 121
+        height: 135
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 803c63cf4aecfee4580cbbc19d97120e
+      internalID: -221833124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_56
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 8260
+        width: 122
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad3dad54a35b91944ae9d95ad9854656
+      internalID: 548050465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_57
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 8260
+        width: 185
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f23704685d7f5bd4c92234b72ad12a55
+      internalID: -1943010280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_59
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 8260
+        width: 164
+        height: 170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 215da2f101e17d54ab24e62e344c9b91
+      internalID: 810781483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_60
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 8263
+        width: 167
+        height: 135
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6821a6a6595bcd54c882ae5f6af4ac35
+      internalID: -29933743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_61
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 8016
+        width: 130
+        height: 206
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9214bdea25869454a86802a5022707ca
+      internalID: 735109757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_62
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 8016
+        width: 130
+        height: 206
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72341b31fad30fb4792cc0dbc9ff1164
+      internalID: 293528363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_63
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 8016
+        width: 172
+        height: 190
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e774c0101cdc95141a29af253e033f04
+      internalID: -1111700879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_64
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 8014
+        width: 37
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcc743f01c67fd64a8aedb893a37ddd2
+      internalID: 253033139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_65
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 8016
+        width: 171
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 922a9908fa33c584f8723e155e8cb9e3
+      internalID: 1005716796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_66
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 8016
+        width: 152
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0baa15c3d9c364408a536d83b5b8763
+      internalID: -1799818338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_67
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 8016
+        width: 129
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 758c690b8dc8b7d49a14d97b1161694e
+      internalID: 950524087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_68
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 7862
+        width: 131
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ba27c03168360248a91f4ea10564dad
+      internalID: 196293337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_69
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 7862
+        width: 169
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3a49b4a46d08cd43b07178d3b5802a6
+      internalID: -688798086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_70
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 7862
+        width: 208
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd0007abb4689dd4a979c9d76f63f814
+      internalID: -1662320820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_71
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 7862
+        width: 112
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 723331ba9fdb9314c89dedc03fad4c24
+      internalID: 2084547309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_72
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 7646
+        width: 126
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac76687f0d9271f46a8312bcfb813a16
+      internalID: -2028725277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_74
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 7646
+        width: 185
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8acb8c4437d5e3c4b92508ec2bb2ded1
+      internalID: 104735206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_75
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 7714
+        width: 5
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c09958fab96a33449a9878e827b1809e
+      internalID: 1254538680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_77
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 7646
+        width: 133
+        height: 149
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83481c38ac4210f46af1013deef9f4ad
+      internalID: -1893297102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_78
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 7445
+        width: 125
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c25b3b6d971db734fb4b73ba3b1aad88
+      internalID: 461181973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_79
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 7445
+        width: 223
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76fd685319a87c941ba1b59519037da9
+      internalID: 395344486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_80
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 7445
+        width: 217
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9437c356b4cd4f940b2f84a5724c1f34
+      internalID: -2103854855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_82
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 7177
+        width: 123
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4327aae3d3c272a4da297e83d30120ff
+      internalID: 1966005493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_83
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 7177
+        width: 107
+        height: 184
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ef9dafda1d8f174ba2895078c3315db
+      internalID: -1191390458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_85
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 7177
+        width: 219
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82ae730df3839ef48aa47e17ffbb0f78
+      internalID: -80199432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_86
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 7178
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8fb3d201e925bd41bb1e153f7cb4210
+      internalID: 564989367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_87
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 7177
+        width: 184
+        height: 98
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c62ea0e2f5c2ffe43ae1951ca128e8c4
+      internalID: 1967369358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_88
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 7177
+        width: 177
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74c59d78561cbfa48a3e75f14acb3581
+      internalID: 112914642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_89
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 6958
+        width: 190
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5155932034bab244883a160185a29cd1
+      internalID: -1294519582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_90
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 6958
+        width: 192
+        height: 127
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9840d1365c777c34db447e15829b70fa
+      internalID: -2110051519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_91
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 6958
+        width: 206
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d64609e21927311449859bdd0ff93d0e
+      internalID: 220798412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_92
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 6958
+        width: 171
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6340f3c0791185148adc8aa4de320048
+      internalID: 217189748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_93
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 6958
+        width: 173
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf3cbff1f50809f4ab16f33ae8d3770f
+      internalID: 280763879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_94
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 6958
+        width: 172
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d01d8f72e734a0848b976f9adba78a48
+      internalID: -1001558262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_95
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 6958
+        width: 152
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc70bc226844afb4daa1874f2b782e1b
+      internalID: 467967566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_96
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 6739
+        width: 118
+        height: 179
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c6879f69ca933447b61207a51af75f0
+      internalID: -2104449672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_97
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 6739
+        width: 137
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42848c8fef3731a46a3a07040e9f8f0c
+      internalID: 1307601748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_98
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 6739
+        width: 181
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df27cb30955bb3346bbd392b2fb5cbfb
+      internalID: 1077682636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_99
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 6739
+        width: 121
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2826e6450c31fc446a7791910619f407
+      internalID: -1267507772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_100
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 6739
+        width: 150
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5438e2c191ea944d90f290bae5e045c
+      internalID: -848116239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_101
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 6511
+        width: 146
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ebb16147e5edaf4d903bb42785d85d3
+      internalID: 1247536890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_102
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 6511
+        width: 195
+        height: 190
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac471e28e9c730f4a8e16378c7700c22
+      internalID: 568338962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_103
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 6663
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa8f3010c3d1a0d4e9602d3402269f0c
+      internalID: -1630928232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_104
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 6511
+        width: 123
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb5a67ed1efbe0a4f96d87ebec099b2e
+      internalID: -2146790645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_105
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 6511
+        width: 191
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a194795139ce66d409751143e5555dd0
+      internalID: 1166384359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_106
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 6511
+        width: 169
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b313030f827808241becd07661f46a78
+      internalID: -998246012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_107
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 6511
+        width: 124
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdbc1a0ff6ebbad4dadab3125c024770
+      internalID: 1608242695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_108
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 6310
+        width: 123
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 020d4a9d230f2014dbb76e33a61ebded
+      internalID: -77185023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_109
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 6310
+        width: 122
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 670a847a33e9a724dbd61bf85bde10ca
+      internalID: 1005291505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_110
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 6310
+        width: 246
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cdd9ada0c8253249bc0a0e10558017b
+      internalID: -248072012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_111
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 6313
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1970335fa8efec442830cccfc9137c47
+      internalID: -1153734839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_112
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 6310
+        width: 116
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26956bb541681e9489390d8039543f57
+      internalID: -1813927515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_113
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 6313
+        width: 59
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92614ed5eb5822946ac04e9e724d6837
+      internalID: -904388654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_114
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 6310
+        width: 125
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9111c72288e02cb4aa1ce2455d965dd3
+      internalID: -1220644174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_115
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 6310
+        width: 126
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9314091d6af8fa448a86d5598a63a8d
+      internalID: 427181820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_116
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 6310
+        width: 122
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 694958121882cd1469c89bf80f82cc2e
+      internalID: -1789395279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_117
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 6117
+        width: 143
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ca91a93d795cbe48a3a5d3f41151dc1
+      internalID: -1158521766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_118
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 6117
+        width: 152
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d97f3d3c4392c9c4584f551adf5d3467
+      internalID: 1414946305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_119
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 6117
+        width: 123
+        height: 155
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95e8ee3f1a58e1349ae19e8f9f8535db
+      internalID: -1547227744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_120
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 6117
+        width: 132
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdcfd32a981170e4cacb400febd7981c
+      internalID: 1592404632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_121
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 6117
+        width: 178
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c68b3a487f10be343ba1f1cb476b8381
+      internalID: -1802113416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_122
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 6117
+        width: 173
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 842734d48119e5d4d80f5b9fae9da1cc
+      internalID: 1258999859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_123
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 5913
+        width: 185
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26182bf33cf550f4da808ee92fa6c87c
+      internalID: 1772331994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_124
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 5913
+        width: 164
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cc9d372649d39b4e8402275334e5105
+      internalID: -254133283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_125
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 5913
+        width: 229
+        height: 166
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dabf61c5dd11d514ca195abc7cc6857d
+      internalID: -1607434033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_126
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 5913
+        width: 235
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f03d2469552c4494a88d82177aed115c
+      internalID: -132231901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_127
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 5913
+        width: 157
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97085c1ff75652548959553306958c95
+      internalID: 156771938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_128
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 5913
+        width: 155
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b2f73a7c74fcf64897a18b917e07b6b
+      internalID: -1576078004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_129
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 5699
+        width: 142
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23827a5063b94ce4bbf4dea4d98394b9
+      internalID: -1720120362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_130
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 5699
+        width: 164
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d40cee2dcb7a9b245b902a18220e087c
+      internalID: -329205578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_131
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 5699
+        width: 168
+        height: 176
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffa0028c7483aa74bad1e85a0028e061
+      internalID: -1406435005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_132
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 5699
+        width: 190
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0509c3d6ee6be95428e09b9027019e8e
+      internalID: -1520542618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_133
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 5699
+        width: 171
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54de3cf51333106498ad4ccaf7b618e8
+      internalID: 755195482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_134
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 5475
+        width: 178
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 780780bb0c722cd418c0bac31630dfbf
+      internalID: 812941607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_135
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 5481
+        width: 154
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 723518093c30fe04cb0b83236b2be3ca
+      internalID: 1665796130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_136
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 5475
+        width: 135
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01da470927698fa4d862afb2bb819209
+      internalID: -1271553168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_137
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 5475
+        width: 220
+        height: 186
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99313928ee464b146b9b04bf79fc5729
+      internalID: -816704814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_138
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 5585
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4045322bff53944eb6d84045d27683a
+      internalID: -1198171973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_139
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 5582
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3172e6a3361bb384a93befef838848d1
+      internalID: -957786050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_140
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 5475
+        width: 168
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c2d3b90d0d66d54f8ce100b91636d12
+      internalID: -1983465587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_141
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 5475
+        width: 223
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91588cff0de26c44ea86fbd74d1cb845
+      internalID: 1018116967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_142
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 5278
+        width: 150
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b915851a0e17d344807c8115dfc4cdb
+      internalID: -1614926465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_143
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 5278
+        width: 200
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 730be5518052a694e835b4cdb8b26f93
+      internalID: -1145664162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_144
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 5278
+        width: 204
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2a9aec882bbc354a8c2f09e8480b4af
+      internalID: 1811350304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_145
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 5278
+        width: 236
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72aeb20adb02be542a7813793db71d69
+      internalID: 2028809071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_146
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 5278
+        width: 169
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34e494267e4d2574d80c88a8775e4319
+      internalID: -451580194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_147
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 5278
+        width: 154
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b7ad2955067f9b4e9a2f1e4fc945014
+      internalID: 308727074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_148
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 5057
+        width: 146
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99439e7d026bb7042b4e04cb79a3c064
+      internalID: 263900896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_149
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 5057
+        width: 213
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bc1d5e1456f5b4428f182c84f9d8860
+      internalID: -2012966999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_150
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 5057
+        width: 202
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 675a221d408707e40b6842b18b7d7935
+      internalID: -1342835550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_151
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 5057
+        width: 260
+        height: 164
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac4a8e2c5b2eca14981135a76dbf4cbe
+      internalID: 1725799244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_152
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 5057
+        width: 207
+        height: 183
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3156d15fbc779c428cef09d0f1615c0
+      internalID: -791408778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_153
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 5057
+        width: 211
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 019eee652361b794ca5c8346478ca74c
+      internalID: -455701590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_154
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 4838
+        width: 130
+        height: 149
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b77593162ba86f40a186e5a0e2a37b7
+      internalID: -767341701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_155
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 4838
+        width: 160
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79cdfd6ef1326c540bbf4e7032b9e0d8
+      internalID: -585840089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_156
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 4838
+        width: 205
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07b26f58eecf3654a90129cb9d1c3d2a
+      internalID: -154535307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_157
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 4838
+        width: 144
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebb01076c8f48c0469b0b8792e66ee90
+      internalID: 585910726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_158
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 4838
+        width: 203
+        height: 164
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68db376b464102b439811073f592cf50
+      internalID: 2050569122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_159
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 4838
+        width: 132
+        height: 179
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5c9adb0db0d8f240b9950a3c6b5baab
+      internalID: -212455166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_160
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 4608
+        width: 169
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cfdcf580f67ad24eb903c17cc4799a7
+      internalID: 1845144014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_161
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 4608
+        width: 151
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f6cf52dcb8a6a4418d744b3a4d66492
+      internalID: 548050646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_162
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 4608
+        width: 214
+        height: 179
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80f6d68c894964040afc4b4578e50858
+      internalID: 295318999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_163
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 4621
+        width: 44
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19891d6dabf872f48917fcb499795874
+      internalID: 1183392478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_164
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 4608
+        width: 191
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bb9d263f5b68d84aa323e805b403077
+      internalID: -1122520861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_165
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 4608
+        width: 159
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a4004f0aece71548ba5407722ae851e
+      internalID: -616037403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_166
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 4361
+        width: 181
+        height: 201
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3de71a83841b454e9728ff731f7523d
+      internalID: 2100429268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_167
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 4545
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e760518a48bccc49ba025e822b9d273
+      internalID: -515522944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_168
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 4361
+        width: 110
+        height: 207
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3de4f4e052000d44cabaa6d3f14c12a9
+      internalID: -1195852911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_169
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 4361
+        width: 106
+        height: 135
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69f2fb71743a83845904abaa795a2b31
+      internalID: -2135313081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_170
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 4361
+        width: 114
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dc760bd12b1ffc4694e5e6cbfef0898
+      internalID: 176993498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_171
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 4361
+        width: 38
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 600d044267537234c8414c58af95e84d
+      internalID: -459306562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_172
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 4361
+        width: 97
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02002f626f3bd6745816c1fe021623bd
+      internalID: 435935423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_173
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 4123
+        width: 160
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 063c5c871defc234a92df3175006238b
+      internalID: 790267326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_174
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 4123
+        width: 105
+        height: 199
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66a30fc0c23e85b4982c63ccc1a093df
+      internalID: 1199018475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_175
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 4123
+        width: 131
+        height: 186
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d55e982194acdb941add40c218b5835d
+      internalID: 840879324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_176
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 4123
+        width: 186
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b7adf5ee49d2c846acc413ad279df41
+      internalID: -372836903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_177
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 4123
+        width: 246
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec168ee1d224ce84887979c10ae18e98
+      internalID: -1307799413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_178
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 4123
+        width: 177
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4089b22bb29bb6c4bb1137c0209e2a39
+      internalID: 1267384202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_179
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 4123
+        width: 152
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f879c12cfecd1b348826cd6cdd9b6a5a
+      internalID: -957169415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_180
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 4123
+        width: 160
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38a2ee4c0675a664cb7a04bc6a0f8ebf
+      internalID: 1887235421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_181
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 3852
+        width: 133
+        height: 216
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e1168990e47a5243b2111d4ab2ff207
+      internalID: -405052568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_182
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 3852
+        width: 133
+        height: 233
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14ae56685fdf7d244b2ddc7acde975cc
+      internalID: -264659808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_183
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 3852
+        width: 135
+        height: 233
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d8921a3a1a45fa4aa057c3737406b73
+      internalID: -1483366173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_184
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 3852
+        width: 153
+        height: 195
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a74f8ce095b36f4c889bb16e7ef2483
+      internalID: 1448116631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_185
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 3852
+        width: 154
+        height: 196
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5de06e29040ef7b4b89ff8a3903d84bc
+      internalID: 342794711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_186
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 3852
+        width: 177
+        height: 204
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b7e58303a8a0d04f9fd6779e5e547e1
+      internalID: 1094294325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_187
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 3852
+        width: 176
+        height: 196
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8972e9db4d16554f98c565143645d87
+      internalID: 2142875611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_188
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 3852
+        width: 212
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 175edf080fb500947a6f5d41630d348c
+      internalID: 177519296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_189
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 3852
+        width: 213
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ad0bcedf712c214e939f013e2038a1f
+      internalID: -1472004289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_190
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 3634
+        width: 119
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc8b76b0a31d28340ad334f47bec3468
+      internalID: -856161226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_191
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 3634
+        width: 114
+        height: 175
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10703c9abd4909b4e934f69ccf49c33f
+      internalID: 420031292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_192
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 3634
+        width: 114
+        height: 171
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ad8a13510d322b4985a3833e93730be
+      internalID: 938139730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_193
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 3634
+        width: 164
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52755ed45ea07e94baaba1a8aff3cbec
+      internalID: -1934305303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_194
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 3634
+        width: 241
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eeeb03c7a324aad498c2cadb580030ae
+      internalID: 1586527540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_195
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 3769
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4412e473ab82b62459f3b29b9485dace
+      internalID: -933746098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_196
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 3721
+        width: 9
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a17f716d236c2b2429cb94d05a478d63
+      internalID: -1142267537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_197
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 3742
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: caec0c38f7be32f4ab5ab5951f32b63a
+      internalID: -1264284344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_198
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 3634
+        width: 121
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a1d125114eb7ab4b809cd217083ef7a
+      internalID: 2062666273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_199
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 3674
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0847793c1e66a874786d8167ad71053a
+      internalID: -761648840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_200
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 3634
+        width: 204
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cc9c07c784ce324aaf6769c17c221ec
+      internalID: -370461050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_201
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 3392
+        width: 123
+        height: 204
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97119a661ed16924f8dc2f32ab4f49cb
+      internalID: 1183790213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_202
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 3392
+        width: 135
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b890a47df6d2eac48bb6c04e133f8083
+      internalID: 257386185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_203
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 3392
+        width: 125
+        height: 185
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd0ff056e4ec6a4468a8d59f8eb64b6f
+      internalID: -1646111589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_204
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 3392
+        width: 181
+        height: 164
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa631345ed385ee4b9900a39ce6953b9
+      internalID: 1499070087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_205
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 3392
+        width: 147
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17b39c60534668b4288de9479a25f430
+      internalID: -58336693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_206
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 3392
+        width: 189
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c87799ebd0ef024992c468bd9d6f0e8
+      internalID: 793011858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_207
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 3177
+        width: 146
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eba140fc3037f8747a206ea0775c13a2
+      internalID: -1567306247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_208
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 3177
+        width: 120
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a10eb909b357ab4997012828b142cc2
+      internalID: 1540907993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_209
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 3177
+        width: 119
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 014c8e9b56fef1d45b73bc94daddc1db
+      internalID: 1614140313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_210
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 3177
+        width: 157
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7560388680f42de45a372ac1d4bc6342
+      internalID: -926638985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_211
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 3177
+        width: 166
+        height: 135
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7be66b51df957434d92aedddab596b24
+      internalID: -1664512259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_212
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 3177
+        width: 140
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b82c3fe5d449e834d8303bcfe6327967
+      internalID: -1660379259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_213
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 3181
+        width: 169
+        height: 173
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f27591e1231dec94995c261ac033b3b7
+      internalID: 522565816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_214
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 3177
+        width: 179
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a71fa4063119f446b3b5ec861887197
+      internalID: 1495220655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_215
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 2956
+        width: 137
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77b77382da2efea4bb340bce8beb319f
+      internalID: 678909289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_216
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 2956
+        width: 163
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d669d1fb39313c40b9442c6dde7364a
+      internalID: 2067017499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_217
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 2956
+        width: 134
+        height: 183
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dbb1f23df6181344a83313cf4554ec8
+      internalID: -834429690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_218
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 2956
+        width: 144
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3a8691bdb071944cad0fabe8dbfbc99
+      internalID: 550299451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_219
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 2779
+        width: 119
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3efe9f5ddc65fb94bae657954b7ecb22
+      internalID: -1336501535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_220
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 2779
+        width: 121
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c8239f3fca07ee4cad265613719553d
+      internalID: -21474079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_221
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 2779
+        width: 124
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee8c782846a198e43914e445423e1ca1
+      internalID: 1220332321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_222
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 2779
+        width: 126
+        height: 135
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf7fb28411ccee04f92e114804123d13
+      internalID: -109092178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_223
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 2566
+        width: 131
+        height: 157
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4217b7eba2d0a74eba2d45a2bda4425
+      internalID: -990814810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_224
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 2566
+        width: 124
+        height: 175
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47cff32da653425469693a76667b66e1
+      internalID: 385472326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_225
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 2383
+        width: 152
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a8fb4227deea63448e473145db1b0bf
+      internalID: -1417224173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_226
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 2383
+        width: 167
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7021264c5b503d94cad34c200dc15eb3
+      internalID: 355399458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_227
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 2206
+        width: 148
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e7ee98c58bcef844967ef4a76a57b07
+      internalID: 1226319699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_228
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 2206
+        width: 150
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 848e56f994db2dd4da24892cc7444dfc
+      internalID: -1533703364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_229
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 2206
+        width: 154
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b9331871d2e05c40891029e9e444dbc
+      internalID: 1953635322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_230
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 2206
+        width: 149
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0526e8f254534c64bb90634540b838e6
+      internalID: 1531289702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_231
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 2044
+        width: 154
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 707004162e9bcf144bafd70448e17f3f
+      internalID: 780940441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_232
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 2044
+        width: 153
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5667710dcfcd9c747bb9e4632ecc5735
+      internalID: 1997328852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_233
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1876
+        width: 144
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb8c291b9e576064b893554d58bd5735
+      internalID: 726555559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_234
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 1879
+        width: 135
+        height: 127
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bae176a811bc9b24288f21cc82a66dd3
+      internalID: -65449860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_235
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1687
+        width: 152
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b2d5378fa609ed4c801421fd626c3e2
+      internalID: -1303206300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_236
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 1687
+        width: 158
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46c666d8c8e043e4cba4829c89af451c
+      internalID: 1722565292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_237
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 1687
+        width: 140
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0de0851da9a0164fbafbb30ba52160c
+      internalID: 1873295012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_238
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 1687
+        width: 121
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1509ec7e9999bd499fd115a8c0d7154
+      internalID: -1133296897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_239
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1506
+        width: 123
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0d018a4f91c0144eaf5baf79c3ec356
+      internalID: -1487634093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_240
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 1506
+        width: 149
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8aaf63cf3fac7a459ff6652ee08a0c5
+      internalID: 785417796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_241
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1318
+        width: 116
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b07da970a5afbc445af40e68ba9a39ba
+      internalID: 494964815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_242
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 1318
+        width: 110
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30a4bc8ed1006f6409c9b8dd31470552
+      internalID: 1370037353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_243
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1173
+        width: 158
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6df6a5eb0a5156d448735365b7b17d1d
+      internalID: -520547327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_244
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 1173
+        width: 150
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7227f892f108ab0469613f9cdc2cc8e9
+      internalID: -2114290089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_245
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 1173
+        width: 200
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbb5730b520aa034f963e4c1b902f522
+      internalID: 1833721452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_246
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 1175
+        width: 204
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9db9e56e5d0105043aa208b8071dbcdb
+      internalID: -518158361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_247
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 985
+        width: 133
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 924601ead3fa2b44a88601e618729b2b
+      internalID: 2100329627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_248
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 985
+        width: 119
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 212159beeb1cbcd4d9753f38502f102e
+      internalID: 50106240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_249
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 985
+        width: 127
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23275efaf2cfa9e48a719eaf9ef3112b
+      internalID: -57071140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_250
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 985
+        width: 175
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de0ee8c3609d8e549ac02f96fdc226d8
+      internalID: 1603240893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_251
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 794
+        width: 150
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92d9e8e0e27d3c04a834199afc35b003
+      internalID: 228246462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_252
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 794
+        width: 106
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38a776abb3b8d434a96e522be600d1b8
+      internalID: -214532080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_253
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 794
+        width: 180
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51c0d8f37f43e2545ab9e5dbdf65fd07
+      internalID: 1514178162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_254
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 794
+        width: 112
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d34542dc7e9ad24fb65dfa9086a6abc
+      internalID: -461612185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_255
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 699
+        width: 213
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 190ef0f845b8ef14ab8ef1165e8acb87
+      internalID: -50579226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_256
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 644
+        width: 161
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75ea9c901542d644382d6cb21ef06480
+      internalID: -1206822820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_257
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 644
+        width: 156
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d266bf9510a3ba45adcff37533dbccc
+      internalID: -740940535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_258
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 644
+        width: 162
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc2e892c1897edc499315c3f110b1b81
+      internalID: -522271182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_259
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 644
+        width: 152
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bb5615acf1192048aa39f89da48af32
+      internalID: -1463811414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_260
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 644
+        width: 142
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7816ce108f3e7e4448001c2c3b76ca44
+      internalID: -496533676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_261
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 644
+        width: 147
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16ea1dc20a39a1844ae982f3e7d8fd2a
+      internalID: 808140823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_262
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 644
+        width: 140
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6874683bcb172db4cbd0a2c44ef1daa6
+      internalID: -715010278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_263
+      rect:
+        serializedVersion: 2
+        x: 1517
+        y: 593
+        width: 258
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 546bf6f1ef45af241ab8291a74481a03
+      internalID: 1732963565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_264
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 433
+        width: 130
+        height: 164
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6ac1ac58f2517946849a16a8f860366
+      internalID: -186304324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_265
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 434
+        width: 104
+        height: 161
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 376b511ce15a4b740997fe1de8e77a5b
+      internalID: 198377583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_266
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 433
+        width: 123
+        height: 173
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fb8a49ca128cf8439cb3e29ca40300d
+      internalID: 1348163793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_267
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 433
+        width: 198
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8971abcf70bc22e4d8cc840611f35d46
+      internalID: -491564873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_268
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 433
+        width: 198
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bebe5676e69e82044a0f562c86fab4f4
+      internalID: 600789501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_269
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 296
+        width: 387
+        height: 255
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41af9489b7ec2d7469380ff3b31931e9
+      internalID: -1670418022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_270
+      rect:
+        serializedVersion: 2
+        x: 1417
+        y: 295
+        width: 375
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1823251de6880844b8f18cf651789dc7
+      internalID: 789098889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_271
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 220
+        width: 118
+        height: 175
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed20381b156c92149829efc26bbfc587
+      internalID: -351175156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_272
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 220
+        width: 92
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6aedbf90075d0c144b68f725283cf85e
+      internalID: 721424392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_273
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 220
+        width: 142
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6820d902eb8964348a5c63ba88f28b8c
+      internalID: 2144085936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_274
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 220
+        width: 143
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78e4a9b5236623f4ba04b287f4b1230d
+      internalID: 68033833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_275
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 10
+        width: 259
+        height: 257
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62541a2f73fefc047a31fa8b196f932c
+      internalID: -664471253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_276
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 14
+        width: 399
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 060ff424023c87842a70fb0e39da3ffc
+      internalID: 608605033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_277
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 9
+        width: 110
+        height: 155
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a701b68e3a0f9641bd7c2bbb68e67d4
+      internalID: -1883835503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_278
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 9
+        width: 110
+        height: 155
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ad1b99656e73a041a6d64d2e8c25ba9
+      internalID: -20535208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_279
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 9
+        width: 116
+        height: 173
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1271067ece2518c4c92818ddedd12b05
+      internalID: 1016191171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_280
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 9
+        width: 126
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f3f135f00f81da4fb2aa9032216956e
+      internalID: -58280199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_281
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 9
+        width: 158
+        height: 135
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffe1df7774646fa4ca177389fcac372d
+      internalID: 1940391079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_12
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 10189
+        width: 137
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f63ce134ccc31544b211243250838fa
+      internalID: 309525001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_17
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 10010
+        width: 119
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5b413303b3b8c7488cb8553bf24bcfb
+      internalID: -1023847531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_22
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 9792
+        width: 169
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abcfeda2a00366b4790e19723fbae398
+      internalID: -2031298495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_26
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 9792
+        width: 97
+        height: 174
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d7c948eab5172c48afa91cadc595aa3
+      internalID: -686310925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_30
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 9597
+        width: 120
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dd0a59d990e19446adef903abfe21cd
+      internalID: -390690064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_39
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 9054
+        width: 151
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89add98c377544743804b1f5e7979144
+      internalID: 698368084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_55
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 8260
+        width: 120
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87e26f3a128366d46941431cc0d3d831
+      internalID: -841583681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_58
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 8357
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eecd06fe47708fd419c3f9ad47a59b56
+      internalID: 1882608828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_73
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 7646
+        width: 121
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60457ea9100c4a74686eeb0ba7ec1dd7
+      internalID: 1128218447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_76
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 7646
+        width: 185
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88e0ddd26f37ef34880a8d23840a0e4a
+      internalID: 1286276467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_81
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 7445
+        width: 128
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3717068d4ea52554ca7d330047bfeff9
+      internalID: 595229539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roronoa Zoro (1)_chroma_84
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 7327
+        width: 143
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfad968e842fe0b45ad93c9901057f7c
+      internalID: 1395770505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Roronoa Zoro (1)_chroma_0: 350167385
+      Roronoa Zoro (1)_chroma_1: -553644418
+      Roronoa Zoro (1)_chroma_10: -756587084
+      Roronoa Zoro (1)_chroma_100: -848116239
+      Roronoa Zoro (1)_chroma_101: 1247536890
+      Roronoa Zoro (1)_chroma_102: 568338962
+      Roronoa Zoro (1)_chroma_103: -1630928232
+      Roronoa Zoro (1)_chroma_104: -2146790645
+      Roronoa Zoro (1)_chroma_105: 1166384359
+      Roronoa Zoro (1)_chroma_106: -998246012
+      Roronoa Zoro (1)_chroma_107: 1608242695
+      Roronoa Zoro (1)_chroma_108: -77185023
+      Roronoa Zoro (1)_chroma_109: 1005291505
+      Roronoa Zoro (1)_chroma_11: 384162037
+      Roronoa Zoro (1)_chroma_110: -248072012
+      Roronoa Zoro (1)_chroma_111: -1153734839
+      Roronoa Zoro (1)_chroma_112: -1813927515
+      Roronoa Zoro (1)_chroma_113: -904388654
+      Roronoa Zoro (1)_chroma_114: -1220644174
+      Roronoa Zoro (1)_chroma_115: 427181820
+      Roronoa Zoro (1)_chroma_116: -1789395279
+      Roronoa Zoro (1)_chroma_117: -1158521766
+      Roronoa Zoro (1)_chroma_118: 1414946305
+      Roronoa Zoro (1)_chroma_119: -1547227744
+      Roronoa Zoro (1)_chroma_12: 309525001
+      Roronoa Zoro (1)_chroma_120: 1592404632
+      Roronoa Zoro (1)_chroma_121: -1802113416
+      Roronoa Zoro (1)_chroma_122: 1258999859
+      Roronoa Zoro (1)_chroma_123: 1772331994
+      Roronoa Zoro (1)_chroma_124: -254133283
+      Roronoa Zoro (1)_chroma_125: -1607434033
+      Roronoa Zoro (1)_chroma_126: -132231901
+      Roronoa Zoro (1)_chroma_127: 156771938
+      Roronoa Zoro (1)_chroma_128: -1576078004
+      Roronoa Zoro (1)_chroma_129: -1720120362
+      Roronoa Zoro (1)_chroma_13: 486707806
+      Roronoa Zoro (1)_chroma_130: -329205578
+      Roronoa Zoro (1)_chroma_131: -1406435005
+      Roronoa Zoro (1)_chroma_132: -1520542618
+      Roronoa Zoro (1)_chroma_133: 755195482
+      Roronoa Zoro (1)_chroma_134: 812941607
+      Roronoa Zoro (1)_chroma_135: 1665796130
+      Roronoa Zoro (1)_chroma_136: -1271553168
+      Roronoa Zoro (1)_chroma_137: -816704814
+      Roronoa Zoro (1)_chroma_138: -1198171973
+      Roronoa Zoro (1)_chroma_139: -957786050
+      Roronoa Zoro (1)_chroma_14: 536276674
+      Roronoa Zoro (1)_chroma_140: -1983465587
+      Roronoa Zoro (1)_chroma_141: 1018116967
+      Roronoa Zoro (1)_chroma_142: -1614926465
+      Roronoa Zoro (1)_chroma_143: -1145664162
+      Roronoa Zoro (1)_chroma_144: 1811350304
+      Roronoa Zoro (1)_chroma_145: 2028809071
+      Roronoa Zoro (1)_chroma_146: -451580194
+      Roronoa Zoro (1)_chroma_147: 308727074
+      Roronoa Zoro (1)_chroma_148: 263900896
+      Roronoa Zoro (1)_chroma_149: -2012966999
+      Roronoa Zoro (1)_chroma_15: 383714413
+      Roronoa Zoro (1)_chroma_150: -1342835550
+      Roronoa Zoro (1)_chroma_151: 1725799244
+      Roronoa Zoro (1)_chroma_152: -791408778
+      Roronoa Zoro (1)_chroma_153: -455701590
+      Roronoa Zoro (1)_chroma_154: -767341701
+      Roronoa Zoro (1)_chroma_155: -585840089
+      Roronoa Zoro (1)_chroma_156: -154535307
+      Roronoa Zoro (1)_chroma_157: 585910726
+      Roronoa Zoro (1)_chroma_158: 2050569122
+      Roronoa Zoro (1)_chroma_159: -212455166
+      Roronoa Zoro (1)_chroma_16: 1479741823
+      Roronoa Zoro (1)_chroma_160: 1845144014
+      Roronoa Zoro (1)_chroma_161: 548050646
+      Roronoa Zoro (1)_chroma_162: 295318999
+      Roronoa Zoro (1)_chroma_163: 1183392478
+      Roronoa Zoro (1)_chroma_164: -1122520861
+      Roronoa Zoro (1)_chroma_165: -616037403
+      Roronoa Zoro (1)_chroma_166: 2100429268
+      Roronoa Zoro (1)_chroma_167: -515522944
+      Roronoa Zoro (1)_chroma_168: -1195852911
+      Roronoa Zoro (1)_chroma_169: -2135313081
+      Roronoa Zoro (1)_chroma_17: -1023847531
+      Roronoa Zoro (1)_chroma_170: 176993498
+      Roronoa Zoro (1)_chroma_171: -459306562
+      Roronoa Zoro (1)_chroma_172: 435935423
+      Roronoa Zoro (1)_chroma_173: 790267326
+      Roronoa Zoro (1)_chroma_174: 1199018475
+      Roronoa Zoro (1)_chroma_175: 840879324
+      Roronoa Zoro (1)_chroma_176: -372836903
+      Roronoa Zoro (1)_chroma_177: -1307799413
+      Roronoa Zoro (1)_chroma_178: 1267384202
+      Roronoa Zoro (1)_chroma_179: -957169415
+      Roronoa Zoro (1)_chroma_18: 1753881202
+      Roronoa Zoro (1)_chroma_180: 1887235421
+      Roronoa Zoro (1)_chroma_181: -405052568
+      Roronoa Zoro (1)_chroma_182: -264659808
+      Roronoa Zoro (1)_chroma_183: -1483366173
+      Roronoa Zoro (1)_chroma_184: 1448116631
+      Roronoa Zoro (1)_chroma_185: 342794711
+      Roronoa Zoro (1)_chroma_186: 1094294325
+      Roronoa Zoro (1)_chroma_187: 2142875611
+      Roronoa Zoro (1)_chroma_188: 177519296
+      Roronoa Zoro (1)_chroma_189: -1472004289
+      Roronoa Zoro (1)_chroma_19: 264179264
+      Roronoa Zoro (1)_chroma_190: -856161226
+      Roronoa Zoro (1)_chroma_191: 420031292
+      Roronoa Zoro (1)_chroma_192: 938139730
+      Roronoa Zoro (1)_chroma_193: -1934305303
+      Roronoa Zoro (1)_chroma_194: 1586527540
+      Roronoa Zoro (1)_chroma_195: -933746098
+      Roronoa Zoro (1)_chroma_196: -1142267537
+      Roronoa Zoro (1)_chroma_197: -1264284344
+      Roronoa Zoro (1)_chroma_198: 2062666273
+      Roronoa Zoro (1)_chroma_199: -761648840
+      Roronoa Zoro (1)_chroma_2: -16184069
+      Roronoa Zoro (1)_chroma_20: 525280379
+      Roronoa Zoro (1)_chroma_200: -370461050
+      Roronoa Zoro (1)_chroma_201: 1183790213
+      Roronoa Zoro (1)_chroma_202: 257386185
+      Roronoa Zoro (1)_chroma_203: -1646111589
+      Roronoa Zoro (1)_chroma_204: 1499070087
+      Roronoa Zoro (1)_chroma_205: -58336693
+      Roronoa Zoro (1)_chroma_206: 793011858
+      Roronoa Zoro (1)_chroma_207: -1567306247
+      Roronoa Zoro (1)_chroma_208: 1540907993
+      Roronoa Zoro (1)_chroma_209: 1614140313
+      Roronoa Zoro (1)_chroma_21: 505534699
+      Roronoa Zoro (1)_chroma_210: -926638985
+      Roronoa Zoro (1)_chroma_211: -1664512259
+      Roronoa Zoro (1)_chroma_212: -1660379259
+      Roronoa Zoro (1)_chroma_213: 522565816
+      Roronoa Zoro (1)_chroma_214: 1495220655
+      Roronoa Zoro (1)_chroma_215: 678909289
+      Roronoa Zoro (1)_chroma_216: 2067017499
+      Roronoa Zoro (1)_chroma_217: -834429690
+      Roronoa Zoro (1)_chroma_218: 550299451
+      Roronoa Zoro (1)_chroma_219: -1336501535
+      Roronoa Zoro (1)_chroma_22: -2031298495
+      Roronoa Zoro (1)_chroma_220: -21474079
+      Roronoa Zoro (1)_chroma_221: 1220332321
+      Roronoa Zoro (1)_chroma_222: -109092178
+      Roronoa Zoro (1)_chroma_223: -990814810
+      Roronoa Zoro (1)_chroma_224: 385472326
+      Roronoa Zoro (1)_chroma_225: -1417224173
+      Roronoa Zoro (1)_chroma_226: 355399458
+      Roronoa Zoro (1)_chroma_227: 1226319699
+      Roronoa Zoro (1)_chroma_228: -1533703364
+      Roronoa Zoro (1)_chroma_229: 1953635322
+      Roronoa Zoro (1)_chroma_23: 1064327338
+      Roronoa Zoro (1)_chroma_230: 1531289702
+      Roronoa Zoro (1)_chroma_231: 780940441
+      Roronoa Zoro (1)_chroma_232: 1997328852
+      Roronoa Zoro (1)_chroma_233: 726555559
+      Roronoa Zoro (1)_chroma_234: -65449860
+      Roronoa Zoro (1)_chroma_235: -1303206300
+      Roronoa Zoro (1)_chroma_236: 1722565292
+      Roronoa Zoro (1)_chroma_237: 1873295012
+      Roronoa Zoro (1)_chroma_238: -1133296897
+      Roronoa Zoro (1)_chroma_239: -1487634093
+      Roronoa Zoro (1)_chroma_24: -1944924875
+      Roronoa Zoro (1)_chroma_240: 785417796
+      Roronoa Zoro (1)_chroma_241: 494964815
+      Roronoa Zoro (1)_chroma_242: 1370037353
+      Roronoa Zoro (1)_chroma_243: -520547327
+      Roronoa Zoro (1)_chroma_244: -2114290089
+      Roronoa Zoro (1)_chroma_245: 1833721452
+      Roronoa Zoro (1)_chroma_246: -518158361
+      Roronoa Zoro (1)_chroma_247: 2100329627
+      Roronoa Zoro (1)_chroma_248: 50106240
+      Roronoa Zoro (1)_chroma_249: -57071140
+      Roronoa Zoro (1)_chroma_25: 1635875012
+      Roronoa Zoro (1)_chroma_250: 1603240893
+      Roronoa Zoro (1)_chroma_251: 228246462
+      Roronoa Zoro (1)_chroma_252: -214532080
+      Roronoa Zoro (1)_chroma_253: 1514178162
+      Roronoa Zoro (1)_chroma_254: -461612185
+      Roronoa Zoro (1)_chroma_255: -50579226
+      Roronoa Zoro (1)_chroma_256: -1206822820
+      Roronoa Zoro (1)_chroma_257: -740940535
+      Roronoa Zoro (1)_chroma_258: -522271182
+      Roronoa Zoro (1)_chroma_259: -1463811414
+      Roronoa Zoro (1)_chroma_26: -686310925
+      Roronoa Zoro (1)_chroma_260: -496533676
+      Roronoa Zoro (1)_chroma_261: 808140823
+      Roronoa Zoro (1)_chroma_262: -715010278
+      Roronoa Zoro (1)_chroma_263: 1732963565
+      Roronoa Zoro (1)_chroma_264: -186304324
+      Roronoa Zoro (1)_chroma_265: 198377583
+      Roronoa Zoro (1)_chroma_266: 1348163793
+      Roronoa Zoro (1)_chroma_267: -491564873
+      Roronoa Zoro (1)_chroma_268: 600789501
+      Roronoa Zoro (1)_chroma_269: -1670418022
+      Roronoa Zoro (1)_chroma_27: 631001528
+      Roronoa Zoro (1)_chroma_270: 789098889
+      Roronoa Zoro (1)_chroma_271: -351175156
+      Roronoa Zoro (1)_chroma_272: 721424392
+      Roronoa Zoro (1)_chroma_273: 2144085936
+      Roronoa Zoro (1)_chroma_274: 68033833
+      Roronoa Zoro (1)_chroma_275: -664471253
+      Roronoa Zoro (1)_chroma_276: 608605033
+      Roronoa Zoro (1)_chroma_277: -1883835503
+      Roronoa Zoro (1)_chroma_278: -20535208
+      Roronoa Zoro (1)_chroma_279: 1016191171
+      Roronoa Zoro (1)_chroma_28: -1543667437
+      Roronoa Zoro (1)_chroma_280: -58280199
+      Roronoa Zoro (1)_chroma_281: 1940391079
+      Roronoa Zoro (1)_chroma_29: 1400068626
+      Roronoa Zoro (1)_chroma_3: 597837952
+      Roronoa Zoro (1)_chroma_30: -390690064
+      Roronoa Zoro (1)_chroma_31: -643002713
+      Roronoa Zoro (1)_chroma_32: -282771812
+      Roronoa Zoro (1)_chroma_33: -1983486209
+      Roronoa Zoro (1)_chroma_34: 969025719
+      Roronoa Zoro (1)_chroma_35: 1462069764
+      Roronoa Zoro (1)_chroma_36: 692927119
+      Roronoa Zoro (1)_chroma_37: -154256455
+      Roronoa Zoro (1)_chroma_38: -1584645783
+      Roronoa Zoro (1)_chroma_39: 698368084
+      Roronoa Zoro (1)_chroma_4: 1326988908
+      Roronoa Zoro (1)_chroma_40: -1186742662
+      Roronoa Zoro (1)_chroma_41: -94264513
+      Roronoa Zoro (1)_chroma_42: -1602277557
+      Roronoa Zoro (1)_chroma_43: 390418786
+      Roronoa Zoro (1)_chroma_44: -225216957
+      Roronoa Zoro (1)_chroma_45: -797824905
+      Roronoa Zoro (1)_chroma_46: -2034431838
+      Roronoa Zoro (1)_chroma_47: -1799218294
+      Roronoa Zoro (1)_chroma_48: -1280011209
+      Roronoa Zoro (1)_chroma_49: 1562686605
+      Roronoa Zoro (1)_chroma_5: -879195919
+      Roronoa Zoro (1)_chroma_50: -1185792623
+      Roronoa Zoro (1)_chroma_51: 2029531588
+      Roronoa Zoro (1)_chroma_52: -797903939
+      Roronoa Zoro (1)_chroma_53: 1491305092
+      Roronoa Zoro (1)_chroma_54: -221833124
+      Roronoa Zoro (1)_chroma_55: -841583681
+      Roronoa Zoro (1)_chroma_56: 548050465
+      Roronoa Zoro (1)_chroma_57: -1943010280
+      Roronoa Zoro (1)_chroma_58: 1882608828
+      Roronoa Zoro (1)_chroma_59: 810781483
+      Roronoa Zoro (1)_chroma_6: -1216308809
+      Roronoa Zoro (1)_chroma_60: -29933743
+      Roronoa Zoro (1)_chroma_61: 735109757
+      Roronoa Zoro (1)_chroma_62: 293528363
+      Roronoa Zoro (1)_chroma_63: -1111700879
+      Roronoa Zoro (1)_chroma_64: 253033139
+      Roronoa Zoro (1)_chroma_65: 1005716796
+      Roronoa Zoro (1)_chroma_66: -1799818338
+      Roronoa Zoro (1)_chroma_67: 950524087
+      Roronoa Zoro (1)_chroma_68: 196293337
+      Roronoa Zoro (1)_chroma_69: -688798086
+      Roronoa Zoro (1)_chroma_7: 1123476477
+      Roronoa Zoro (1)_chroma_70: -1662320820
+      Roronoa Zoro (1)_chroma_71: 2084547309
+      Roronoa Zoro (1)_chroma_72: -2028725277
+      Roronoa Zoro (1)_chroma_73: 1128218447
+      Roronoa Zoro (1)_chroma_74: 104735206
+      Roronoa Zoro (1)_chroma_75: 1254538680
+      Roronoa Zoro (1)_chroma_76: 1286276467
+      Roronoa Zoro (1)_chroma_77: -1893297102
+      Roronoa Zoro (1)_chroma_78: 461181973
+      Roronoa Zoro (1)_chroma_79: 395344486
+      Roronoa Zoro (1)_chroma_8: -841045418
+      Roronoa Zoro (1)_chroma_80: -2103854855
+      Roronoa Zoro (1)_chroma_81: 595229539
+      Roronoa Zoro (1)_chroma_82: 1966005493
+      Roronoa Zoro (1)_chroma_83: -1191390458
+      Roronoa Zoro (1)_chroma_84: 1395770505
+      Roronoa Zoro (1)_chroma_85: -80199432
+      Roronoa Zoro (1)_chroma_86: 564989367
+      Roronoa Zoro (1)_chroma_87: 1967369358
+      Roronoa Zoro (1)_chroma_88: 112914642
+      Roronoa Zoro (1)_chroma_89: -1294519582
+      Roronoa Zoro (1)_chroma_9: -1604652749
+      Roronoa Zoro (1)_chroma_90: -2110051519
+      Roronoa Zoro (1)_chroma_91: 220798412
+      Roronoa Zoro (1)_chroma_92: 217189748
+      Roronoa Zoro (1)_chroma_93: 280763879
+      Roronoa Zoro (1)_chroma_94: -1001558262
+      Roronoa Zoro (1)_chroma_95: 467967566
+      Roronoa Zoro (1)_chroma_96: -2104449672
+      Roronoa Zoro (1)_chroma_97: 1307601748
+      Roronoa Zoro (1)_chroma_98: 1077682636
+      Roronoa Zoro (1)_chroma_99: -1267507772
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

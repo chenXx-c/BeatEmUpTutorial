@@ -1,0 +1,20 @@
+# Unity generated files
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# IDE generated files
+.vs/
+.idea/
+*.csproj
+*.sln
+*.user
+*.suo
+
+# Codely local settings and generated index
+.codely-cli/settings.json
+.codely-cli/UnityInsight/
